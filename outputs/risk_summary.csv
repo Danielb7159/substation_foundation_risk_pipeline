@@ -1,0 +1,5 @@
+foundation_id,footing_width_m,footing_depth_m,demand_kpa,mean_fos,p05_fos,prob_fos_lt_1_5,status
+F-01,2.4,0.75,274.52,0.873,0.679,1.0,FAIL
+F-02,2.8,0.85,252.3,0.855,0.609,1.0,FAIL
+F-03,2.2,0.7,266.29,0.978,0.821,1.0,FAIL
+F-04,3.1,0.95,236.65,0.865,0.571,0.9997,FAIL

@@ -1,0 +1,5 @@
+﻿foundation_id,axial_load_kn,moment_knm,soil_bearing_mean_kpa,soil_bearing_std_kpa,footing_width_m,footing_depth_m
+F-01,1450,210,240,32,2.4,0.75
+F-02,1820,295,215,38,2.8,0.85
+F-03,1190,145,260,25,2.2,0.70
+F-04,2100,360,205,42,3.1,0.95
